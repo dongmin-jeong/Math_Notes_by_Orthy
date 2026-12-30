@@ -1,8 +1,8 @@
 # Orthy
 
 ## Real Analysis
-- [Construction of the Measure](analysis/week2.md)
-- [Construction of the Measure and Lebesgue Integration](analysis/week3.md)
+- [Construction of the Measure (1)](analysis/week2.md)
+- [Construction of the Measure (2)](analysis/week3.md)
 - [Measurability and Lebesgue Integration](analysis/week4.md)
 - [Construction of Lebesgue Integration and its Application](analysis/week5.md)
 - [Fubini-Tornelli Theorem and Complex Measures](analysis/week6.md)
