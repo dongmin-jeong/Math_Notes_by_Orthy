@@ -1,5 +1,5 @@
 [project]
-site_name = "Maty Blog by Orthy"
+site_name = "Orthy's Math Notes"
 site_url = "https://dongmin-jeong.github.io/Stochastic-Differrential-Equations/"
 
 nav = [
