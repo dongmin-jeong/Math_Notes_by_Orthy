@@ -1,4 +1,4 @@
-# Construction of the Measure and Lebesgue Integration
+# Construction of the Measure (2)
 
 ## Review
 저번 주에 했던 내용들을 간단히 정리하자면, 핵심은
