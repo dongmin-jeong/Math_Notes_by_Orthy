@@ -1,5 +1,7 @@
 # Stochastic Differential Equations
+The contents are based on the lecture "Stochastic Differential Equations" by pf. Gerald Tratnau 2026 Authum at Seoul National University.
 
+The following notes contains the details omitted in the lectures and includes my own observations along the way.
 
 ## Contents
 ### Chapter 7. Stochastic Integration
