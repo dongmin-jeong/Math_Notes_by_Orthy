@@ -36,5 +36,5 @@ extra_javascript = [
 pymdownx.arithmatex.generic = true
 
 [project.theme]
-variant="classic"
+variant="modern"
 font.text = "Noto Sans KR"
