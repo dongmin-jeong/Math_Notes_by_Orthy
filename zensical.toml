@@ -4,12 +4,26 @@ site_url = "https://dongmin-jeong.github.io/Stochastic-Differrential-Equations/"
 
 nav = [
   { "홈" = "index.md" },
-  { "확률미분방정식" = [
+  { "Real Analysis" = [
+    { "해석학1, 2주차" = "analysis/week2.md"},
+    { "해석학1, 3주차" = "analysis/week3.md"},
+    { "해석학1, 4주차" = "analysis/week4.md"},
+    { "해석학1, 5주차" = "analysis/week5.md"},
+    { "해석학1, 6주차" = "analysis/week6.md"},
+    { "해석학1, 7주차" = "analysis/week7.md"},
+    { "해석학1, 8주차" = "analysis/week8.md"},
+    { "해석학1, 9주차" = "analysis/week9.md"},
+    { "해석학1, 10주차" = "analysis/week10.md"},
+    { "해석학1, 11주차" = "analysis/week11.md"},
+    { "해석학1, 12주차" = "analysis/week12.md"},
+  ] },
+  { "SDEs" = [
+    { "7.1. Ito's Formula without Probability (1)" = "sde/7-1-1.md"},
+    { "7.1. Ito's Formula without Probability (2)" = "sde/7-1-2.md"},
+    { "7.2. Quadratic Variation and Continuous Local Martingales" = "sde/7-2.md"},
+    { "7.3. Construction of the Stochastic Integration and Ito-Formula (1)" = "sde/7-3-1.md"},
+    { "7.3. Construction of the Stochastic Integration and Ito-Formula (2)" = "sde/7-3-2.md"},
     { "8.1. Existence and Uniqueness of Ito SDEs in One Dimension" = "sde/8-1.md" },
-    { "7.1. Ito's Formula without Probability (1)" = "docs/sde/7-1-1.md"},
-    { "7.1. Ito's Formula without Probability (2)" = "docs/sde/7-1-2.md"},
-    { "7.2. Quadratic Variation and Continuous Local Martingales" = "docs/sde/7-2.md"},
-    { "7.3. Construction of the Stochastic Integration and Ito-Formula" = "docs/sde/7-3-1.md"},
   ] },
 ]
 
