@@ -7,6 +7,7 @@ nav = [
   { "확률미분방정식" = [
     { "8.1. Existence and Uniqueness of Ito SDEs in One Dimension" = "sde/8-1-existence-uniqueness.md" },
     { "7.1. Ito's Formula without Probability (1)" = "docs/sde/7-1-ito-formula-1.md"},
+    { "7.1. Ito's Formula without Probability (2)" = "docs/sde/7-1-ito-formula-2.md"},
   ] },
 ]
 
@@ -19,4 +20,4 @@ extra_javascript = [
 pymdownx.arithmatex.generic = true
 
 [project.theme]
-font.text = "Noto Serif KR"
+font.text = "Noto Sans KR"
