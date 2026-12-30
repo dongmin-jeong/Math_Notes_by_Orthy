@@ -5,7 +5,8 @@ site_url = "https://dongmin-jeong.github.io/Stochastic-Differrential-Equations/"
 nav = [
   { "홈" = "index.md" },
   { "확률미분방정식" = [
-    { "8.1. 해의 존재성과 유일성" = "sde/8-1-existence-uniqueness.md" },
+    { "8.1. Existence and Uniqueness of Ito SDEs in One Dimension" = "sde/8-1-existence-uniqueness.md" },
+    { "7.1. Ito's Formula without Probability (1)" = "docs/sde/7-1-ito-formula-1.md"},
   ] },
 ]
 
