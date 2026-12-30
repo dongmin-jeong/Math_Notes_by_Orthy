@@ -1,4 +1,11 @@
-# SNU 3-1
+Hello, this is Orthy's blog.
+
+## About Me
+I am an undergraduate student in the Department of Mathematical Sciences at Seoul National University. I am now triple majoring in Economics and Statistics. Currently an undergraduate research intern at [Causality Lab](https://www.sanghacklee.me). My academic interests lie in probability theory and Mathematical Finances.
+
+
+
+
 ## Real Analysis
 - [Construction of the Measure (1)](analysis/week2.md)
 - [Construction of the Measure (2)](analysis/week3.md)
@@ -13,7 +20,6 @@
 - [Elements of the Functional Analysis: Fourier Series](analysis/week12.md)
 
 
-# SNU 3-2
 ## Stocahstic Differential Equations
 
 ### Chapter 7. Stochastic Integration
