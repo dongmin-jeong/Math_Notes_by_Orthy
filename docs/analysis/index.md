@@ -1,5 +1,5 @@
 # Real Analysis
-The contents are based on the lecture "Analysis 1" by Chang-geun Oh, 2026 Spring at Seoul National University. The lecture used [1], [2] and [3] as references.
+The contents are based on the lecture "Analysis 1" by Chang-geun Oh, 2026 Spring at Seoul National University.
 
 The following notes contains the details omitted in the lectures and textbooks and includes my own observations along the way.
 
