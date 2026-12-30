@@ -276,54 +276,38 @@ $$\|\ell_N\|=\sup_{f\in \mathcal{B}}\frac{|\ell_N(f)|}{\|f\|}=L_N$$
 
 then $\ell_N$ is continuous and $\|\ell_N\|\to\infty$ as $N\to\infty$ ; by **Lemma 6.3.** we have $L_N=\|D_N(x)\|_{L^1}\ge c\log N$ hence $\|\ell_N\|\to \infty$ as $N\to\infty$. This contradicts to the uniform boundedness theorem, hence we get a contradiction $\Rightarrow$ there is a continuous function whose Fourier series diverges at $x_0=0$.
 
-For the second item of the theorem, fix a countable dense set
-$E \subset [-\pi,\pi]$. For each $x \in E$, let $\ell_{N,x}$ be the
-continuous linear functional on $\mathcal{B}_{\text{conti}}$ defined by
-\[
-\ell_{N,x}(f) = S_N(f)(x).
-\]
-Since translation by $x$ is an isometry on
-$\mathcal{B}_{\text{conti}}$, we have
-$\|\ell_{N,x}\| = \|\ell_N\| = L_N$ for all $N$. In particular,
-$\sup_N \|\ell_{N,x}\| = \infty$.
+For the second item of the theorem, fix a countable dense set $E \subset [-\pi,\pi]$. For each $x \in E$, let $\ell_{N,x}$ be the continuous linear functional on $\mathcal{B}_{\text{conti}}$ defined by
+
+$$\ell_{N,x}(f) = S_N(f)(x)$$
+
+Since translation by $x$ is an isometry on $\mathcal{B}_{\text{conti}}$, we have $\|\ell_{N,x}\| = \|\ell_N\| = L_N$ for all $N$. In particular, $\sup_N \|\ell_{N,x}\| = \infty$.
 
 Now for each $m \ge 1$, let
-\[
-F_{x,m}
+
+$$F_{x,m}
 :=
 \left\{
 f \in \mathcal{B}_{\text{conti}} :
 \sup_N |\ell_{N,x}(f)| \le m
-\right\}.
-\]
-Since each $\ell_{N,x}$ is continuous, $F_{x,m}$ is closed. We claim
-that $F_{x,m}$ has empty interior. Indeed, suppose that $F_{x,m}$
-contains an open ball of radius $r>0$ centered at $f_0$. Then for any
-$h \in \mathcal{B}_{\text{conti}}$ with $\|h\| \le 1$, both $f_0$ and
-$f_0 + \frac{r}{2}h$ belong to $F_{x,m}$. Hence for all $N$,
-\[
-\frac{r}{2}|\ell_{N,x}(h)|
+\right\}$$
+
+Since each $\ell_{N,x}$ is continuous, $F_{x,m}$ is closed. We claim that $F_{x,m}$ has empty interior. Indeed, suppose that $F_{x,m}$ contains an open ball of radius $r>0$ centered at $f_0$. Then for any $h \in \mathcal{B}_{\text{conti}}$ with $\|h\| \le 1$, both $f_0$ and $f_0 + \frac{r}{2}h$ belong to $F_{x,m}$. Hence for all $N$,
+
+$$\frac{r}{2}|\ell_{N,x}(h)|
 =
 \left|
 \ell_{N,x}\left(f_0+\frac{r}{2}h\right)-\ell_{N,x}(f_0)
 \right|
-\le 2m.
-\]
-It follows that $\|\ell_{N,x}\| \le 4m/r$ for all $N$, a
-contradiction. Thus $F_{x,m}$ is nowhere dense.
+\le 2m$$
 
-Therefore the set of $f$ for which $(S_N(f)(x))_N$ is bounded is
-$\bigcup_{m=1}^{\infty} F_{x,m}$, which is of the first category.
-Since $E$ is countable, the set
-\[
-\bigcap_{x\in E}
+It follows that $\|\ell_{N,x}\| \le 4m/r$ for all $N$, a contradiction. Thus $F_{x,m}$ is nowhere dense.
+
+Therefore the set of $f$ for which $(S_N(f)(x))_N$ is bounded is $\bigcup_{m=1}^{\infty} F_{x,m}$, which is of the first category. Then since $E$ is countable, the set
+
+$$\bigcap_{x\in E}
 \left\{
 f \in \mathcal{B}_{\text{conti}} :
 \sup_N |S_N(f)(x)| = \infty
-\right\}
-\]
-is generic in $\mathcal{B}_{\text{conti}}$. For every $f$ in this
-intersection, its Fourier series diverges at every point of $E$.
-Since $E$ is dense in $[-\pi,\pi]$, the set of continuous functions
-whose Fourier series diverges on a dense set contains a generic set,
-and hence is itself generic.
+\right\}$$
+
+is generic in $\mathcal{B}_{\text{conti}}$. For every $f$ in this intersection, its Fourier series diverges at every point of $E$. Since $E$ is dense in $[-\pi,\pi]$, the set of continuous functions whose Fourier series diverges on a dense set contains a generic set, and hence is itself generic.
