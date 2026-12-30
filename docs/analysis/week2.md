@@ -1,4 +1,4 @@
-# Construction of the measure
+# Construction of the Measure
 
 ## Chapter 1. Measures
 In this chapter, we form the basic concepts of measure theory, develop a general procedure for constructing nontrivial examples of measures, and apply this procedure to construct measures on the real line.
