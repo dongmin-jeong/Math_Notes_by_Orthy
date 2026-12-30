@@ -17,3 +17,6 @@ extra_javascript = [
 
 [project.markdown_extensions]
 pymdownx.arithmatex.generic = true
+
+[project.theme]
+font.text = "Noto Serif KR"
