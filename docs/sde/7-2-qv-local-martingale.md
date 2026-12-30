@@ -6,7 +6,7 @@
 
 참고
 - [7.1. Ito's formula without probability (1)](7-1-ito-formula-1.md)
-- [[7.1. Ito's formula without probability (2)]](7-1-ito-formula-2.md)
+- [7.1. Ito's formula without probability (2)](7-1-ito-formula-2.md)
 
 ---
 ## Motivation and Goal
