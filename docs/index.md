@@ -1,5 +1,4 @@
-# Orthy
-
+# SNU 3-1
 ## Real Analysis
 - [Construction of the Measure (1)](analysis/week2.md)
 - [Construction of the Measure (2)](analysis/week3.md)
@@ -13,6 +12,8 @@
 - [Elements of the Functional Analysis: Baire Category Theorem and Hilbert Spaces](analysis/week11.md)
 - [Elements of the Functional Analysis: Fourier Series](analysis/week12.md)
 
+
+# SNU 3-2
 ## Stocahstic Differential Equations
 
 ### Chapter 7. Stochastic Integration
