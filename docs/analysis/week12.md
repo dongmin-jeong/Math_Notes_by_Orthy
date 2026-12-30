@@ -293,9 +293,7 @@ f \in \mathcal{B}_{\text{conti}} :
 
 Since each $\ell_{N,x}$ is continuous, $F_{x,m}$ is closed. We claim that $F_{x,m}$ has empty interior. Indeed, suppose that $F_{x,m}$ contains an open ball of radius $r>0$ centered at $f_0$. Then for any $h \in \mathcal{B}_{\text{conti}}$ with $\|h\| \le 1$, both $f_0$ and $f_0 + \frac{r}{2}h$ belong to $F_{x,m}$. Hence for all $N$,
 
-$$\frac{r}{2}|\ell_{N,x}(h)|
-=
-\left|
+$$\frac{r}{2}|\ell_{N,x}(h)|=\left|
 \ell_{N,x}\left(f_0+\frac{r}{2}h\right)-\ell_{N,x}(f_0)
 \right|
 \le 2m$$
