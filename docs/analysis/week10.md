@@ -1,4 +1,4 @@
-# Elements of Functional Analysis
+# Elements of Functional Analysis: Hahn-Banach Thoerem and Banach Measure
 
 Chapter 1에서 measure를, Chapter 2에서 적분을, Chapter 3에서 measure decomposition / complex measure / Radon-Nikodym thm / differentiation / FTC - absolute continuous & bounded variation / BV 등을 공부하여 실해석학의 기본 도구를 정리한 뒤, 잠시 Isoperimetric inequality와 Brunn-Minkowski inequality를 증명하는 detour를 돌았다. 이제 우리는 함수해석의 기초를 공부하는데, 특히 Hahn-Banach thm을 이용하여 Lebesgue measure를 확장하는 Banach measure와 Banach integral을 이해하는 것이 중요한 목표가 된다.
 
