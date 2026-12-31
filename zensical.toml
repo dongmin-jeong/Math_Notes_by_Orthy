@@ -3,7 +3,7 @@ site_name = "Orthy's Math Notes"
 site_url = "https://dongmin-jeong.github.io/Stochastic-Differrential-Equations/"
 
 nav = [
-  { "홈" = "index.md" },
+  { "Home" = "index.md" },
   { "Real Analysis" = [
     { "Construction of the Measure (1)" = "analysis/week2.md"},
     { "Construction of the Measure (2)" = "analysis/week3.md"},
