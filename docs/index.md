@@ -1,5 +1,5 @@
 ---
-comments:true
+comments: true
 ---
 
 # Orthy's Math Notes
