@@ -66,3 +66,7 @@ pymdownx.arithmatex.generic = true
 [project.theme]
 variant="modern"
 font.text = "Noto Sans KR"
+
+[project.plugins.git-revision-date-localized]
+type = "iso_date"
+timezone = "Asia/Seoul"
