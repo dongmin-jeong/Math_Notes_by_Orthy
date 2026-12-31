@@ -19,7 +19,7 @@ The following notes contains the details omitted in the lectures and includes my
 - [Martingale Convergence Theorem and Doob's Inequalities](6-3-2.md)
 - [Discrete-time Martingales](6-4.md)
 - [Upcrossing Inequality](6-5.md)
-- [Martingale Convergence Theorem and Path Regularity for Martingale](6-6.md)
+- [Martingale Convergence Theorem and Path Regularity of the Martingale](6-6.md)
 
 ### Chapter 7. Stochastic Integration
 - [7.1. Ito's Formula without Probability (1)](7-1-1.md)
