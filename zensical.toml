@@ -66,6 +66,7 @@ pymdownx.arithmatex.generic = true
 [project.theme]
 variant="modern"
 font.text = "Noto Sans KR"
+custom_dir= "overrides"
 
 [project.plugins.git-revision-date-localized]
 type = "iso_date"
