@@ -18,6 +18,23 @@ nav = [
     { "Elements of the Functional Analysis: Fourier Series" = "analysis/week12.md"},
   ] },
   { "SDEs" = [
+        { "Chapter 2. Basic Probability Theory" = [
+      { "2.1. Basic Probability Theory (1)" = "sde/2-1-1.md" },
+      { "2.1. Basic Probability Theory (2)" = "sde/2-1-2.md" },
+    ] },
+    { "Chapter 5. The Strong Markov Property" = [
+      { "Stopping Times and Filtration" = "sde/5-1.md" },
+    ] },
+    { "Chapter 6. Martingale" = [
+      { "Continuous-time Martingales" = "sde/6-1.md" },
+      { "Optional Stopping Theorem and its Application" = "sde/6-2-1.md" },
+      { "Optional Stopping Time and PDEs" = "sde/6-2-2.md" },
+      { "Doob's Inequalities and their Application" = "sde/6-3-1.md" },
+      { "Martingale Convergence Theorem and Doob's Inequalities" = "sde/6-3-2.md" },
+      { "Discrete-time Martingales" = "sde/6-4.md" },
+      { "Upcrossing Inequality" = "sde/6-5.md" },
+      { "Martingale Convergence Theorem and Path Regularity of the Martingale" = "sde/6-6.md" },
+    ] },
     { "Chapter 7. Stochastic Integration" = [
       { "7.1. Ito's Formula without Probability (1)" = "sde/7-1-1.md" },
       { "7.1. Ito's Formula without Probability (2)" = "sde/7-1-2.md" },
