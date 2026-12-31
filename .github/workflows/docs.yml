@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          fetch-depth:0
+          fetch-depth: 0
       - uses: actions/configure-pages@v6
       - uses: actions/setup-python@v6
         with:
