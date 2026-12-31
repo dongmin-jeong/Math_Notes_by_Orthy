@@ -1,6 +1,6 @@
 [project]
 site_name = "Orthy's Math Notes"
-site_url = "https://dongmin-jeong.github.io/Stochastic-Differrential-Equations/"
+site_url = "https://dongmin-jeong.github.io/Math_Notes_by_Orthy/"
 
 nav = [
   { "Home" = "index.md" },
